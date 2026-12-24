@@ -1,0 +1,88 @@
+# ==============================
+# Java / Spring Boot / Maven
+# ==============================
+
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+.kotlin
+*.class
+*.jar
+*.war
+
+# ==============================
+# IntelliJ IDEA
+# ==============================
+
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ==============================
+# Eclipse
+# ==============================
+
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# ==============================
+# NetBeans
+# ==============================
+
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ==============================
+# VS Code
+# ==============================
+
+.vscode/
+!.vscode/extensions.json
+
+# ==============================
+# React / Node.js / Vite
+# ==============================
+
+node_modules/
+dist/
+dist-ssr/
+*.local
+coverage/
+
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==============================
+# Environment / Secrets
+# ==============================
+
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Logs
+# ==============================
+
+logs/
+*.log
+
+# ==============================
+# Operating System
+# ==============================
+
+.DS_Store
+Thumbs.db
